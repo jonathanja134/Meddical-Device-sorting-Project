@@ -1,0 +1,23 @@
+# Data & ML
+data/**
+models/**
+runs/
+weights/
+*.pt
+*.onnx
+
+!data/README.md
+!models/README.md
+
+# Python
+__pycache__/
+venv/
+.env
+.ipynb_checkpoints/
+
+# Logs
+logs/
+outputs/
+
+# OS
+.DS_Store
